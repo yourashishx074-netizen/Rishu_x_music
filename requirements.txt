@@ -1,8 +1,9 @@
 pyrofork
 tgcrypto
 py-tgcalls
-yt-dlp
+yt-dlp[default]
 psutil
 python-dotenv
 pymongo[srv]
 gTTS
+
